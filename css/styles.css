@@ -1,0 +1,538 @@
+/* --- СБРОС СТИЛЕЙ --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif; /* Пока временный шрифт*/
+    background-color: #000; /* Пока чёрный фон*/
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- КОНТЕЙНЕР (ограничивает ширину) --- */
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 72px;
+    width: 100%;
+}
+
+/* ШАПКА */
+.header {
+    padding: 24px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Тонкая полоска снизу */
+}
+
+.header__inner {
+    display: flex; /* Выстраивает элементы в ряд */
+    justify-content: space-between; /* Раскидывает по краям */
+    align-items: center; /* Выравнивает по центру по вертикали */
+}
+
+.logo {
+    display: flex;
+    align-items: center; /* Выравниваем по центру по вертикали */
+    gap: 10px; /* Расстояние между картинкой и текстом */
+    font-size: 20px; /* Размер текста */
+    font-weight: 600;
+    color: #fff;
+}
+
+.logo-img {
+    height: 24px; /* Высота иконки , потом подогнать нормально надо  */
+    width: auto;
+    display: block;
+}
+
+.header__right {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Расстояние между телефоном и бургером */
+}
+
+.phone {
+    font-size: 16px;
+}
+
+/* КНОПКА БУРГЕР */
+.burger {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 5px;
+}
+
+.burger span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #fff;
+}
+/*ГЛАВНЫЙ ЭКРАН (HERO)*/
+
+.hero {
+    padding-top: 80px;
+    padding-bottom: 40px;
+}
+
+/* Делаем две колонки: текст и картинка */
+.hero__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 80px; /* Отступ до преимуществ */
+}
+
+.hero__content {
+    max-width: 650px; /* Ограничиваем ширину текста */
+}
+
+/* Большой заголовок */
+.hero__title {
+    font-size: 72px;
+    line-height: 1.1;
+    font-weight: 700;
+    margin-bottom: 24px;
+    letter-spacing: -1px;
+}
+
+/* Зеленый акцент (бирюзовый цвет) */
+.accent {
+    color: #00E0A4; /* Цвет из макета */
+}
+
+.hero__desc {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #a0a0a0; /* Сероватый текст */
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+/* Кнопка (зеленая) */
+.btn-primary {
+    background-color: #00E0A4;
+    color: #000;
+    padding: 16px 32px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #00c790; /* Чуть темнее при наведении */
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 500px; /* Максимальная ширина куба */
+    height: auto;
+    display: block;
+    margin: 0 auto; /* Чтобы центрировался, если экран узкий */
+}
+
+/* БЛОК ПРЕИМУЩЕСТВ (3 штуки в ряд) */
+
+.hero__features {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 40px;
+    border-top: 1px solid #333; /* Линия сверху */
+}
+
+.feature-item {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    max-width: 300px;
+}
+
+.feature-icon {
+    font-size: 24px;
+    color: #00E0A4;
+}
+
+.feature-item h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.feature-item p {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.4;
+}
+
+/* =========================================
+   СЕКЦИЯ УСЛУГ (2x2)
+   ========================================= */
+
+.services-section {
+    background-color: #f4f5f7; /* Светло-серый фон из макета */
+    color: #111;
+    padding: 100px 0;
+}
+
+.section-title {
+    font-size: 48px;
+    line-height: 1.1;
+    font-weight: 500; /* На макете шрифт кажется чуть тоньше */
+    margin-bottom: 50px;
+    letter-spacing: -0.5px;
+}
+
+/* Сетка 2 колонки */
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Сама карточка */
+.service-card {
+    background-color: #fff;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Темная карточка */
+.card-dark {
+    background-color: #0a0a0a;
+    color: #fff;
+}
+
+/* Шапка карточки (цифра + заголовок + стрелка) */
+.card-header {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 24px;
+    position: relative;
+}
+
+/* Квадратик с цифрой */
+.card-num {
+    background-color: #00E0A4; /* Бирюзовый */
+    color: #000;
+    font-size: 16px;
+    font-weight: 600;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    flex-shrink: 0; /* Чтобы не сжимался */
+}
+
+/* В темной карточке цифра желтая, в белых — черная */
+.card-dark .card-num {
+    background-color: #fce662; /* Желтый из макета */
+}
+.service-card:not(.card-dark) .card-num {
+    background-color: #111;
+    color: #fce662;
+}
+
+/* Заголовок карточки */
+.card-title {
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 500;
+    padding-right: 30px; /* Место для стрелки */
+}
+
+/* Стрелка в правом верхнем углу */
+.card-arrow {
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: #00E0A4; /* Бирюзовая в темной */
+    text-decoration: none;
+    font-size: 24px;
+    line-height: 1;
+}
+.service-card:not(.card-dark) .card-arrow {
+    color: #111; /* Черная в белых */
+}
+
+/* Описание */
+.card-desc {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #888;
+    margin-bottom: 24px;
+}
+.card-dark .card-desc {
+    color: #a0a0a0;
+}
+
+/* Список с квадратными маркерами */
+.card-list {
+    list-style: none; /* Убираем стандартные точки */
+    padding: 0;
+    margin-bottom: 30px;
+    flex-grow: 1; /* Прижимает футер к низу карточки */
+}
+
+.card-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+/* Рисуем квадратный маркер через псевдоэлемент */
+.card-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 4px;
+    height: 4px;
+    background-color: #00E0A4; /* Бирюзовый маркер */
+}
+.card-dark .card-list li::before {
+    background-color: #00E0A4; 
+}
+.service-card:not(.card-dark) .card-list li::before {
+    background-color: #111; /* Черный маркер в белых карточках */
+}
+
+/* Подвал карточки (надпись + результат) */
+.card-footer {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid rgba(0,0,0,0.1); /* Линия */
+    padding-top: 16px;
+}
+.card-dark .card-footer {
+    border-top-color: rgba(255,255,255,0.1);
+}
+
+.footer-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.footer-result {
+    font-size: 16px;
+    font-weight: 500;
+    color: #00E0A4; /* Результат всегда бирюзовый */
+}
+.service-card:not(.card-dark) .footer-result {
+    color: #111; /* В белых карточках результат черный */
+}
+
+/* =========================================
+   СЕКЦИЯ С ФОРМОЙ (CTA)
+   ========================================= */
+
+.cta-section {
+    background-color: #4af0c0; /* Яркий бирюзовый цвет из макета */
+    padding: 100px 0;;
+    color: #111;
+}
+
+/* Сетка: Текст слева, Форма справа */
+.cta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+/* --- Левая часть (Текст) --- */
+.cta-title {
+    font-size: 56px;
+    line-height: 1.1;
+    font-weight: 500;
+    margin-bottom: 24px;
+    letter-spacing: -1px;
+}
+
+.cta-desc {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    max-width: 400px;
+}
+
+.cta-list {
+    list-style: none;
+    margin-bottom: 40px;
+}
+
+.cta-list li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+/* Галочки в списке */
+.cta-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: bold;
+}
+
+.cta-note {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: 20px;
+    max-width: 400px;
+}
+
+.note-icon {
+    font-size: 20px;
+}
+
+.cta-note p {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #333;
+}
+
+/* --- Правая часть (Форма) --- */
+.cta-form-wrapper {
+    background-color: #0a0a0a; /* Темный фон формы */
+    padding: 40px;
+    color: #fff;
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.form-header h3 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.form-close {
+    color: #00E0A4;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+/* Инпуты */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Два инпута в ряд */
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 12px;
+    color: #a0a0a0;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: #fff;
+    padding: 14px 16px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #00E0A4; /* Подсветка при клике */
+}
+
+.form-group textarea {
+    resize: vertical; /* Можно тянуть вниз */
+    min-height: 100px;
+}
+
+/* Чекбокс */
+.form-checkbox {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.form-checkbox input {
+    margin-top: 4px;
+    accent-color: #00E0A4; /* Цвет галочки */
+}
+
+.form-checkbox label {
+    font-size: 12px;
+    color: #a0a0a0;
+    line-height: 1.4;
+}
+
+.form-checkbox a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Кнопка отправки */
+.btn-submit {
+    width: 100%;
+    background-color: #4af0c0;
+    color: #000;
+    border: none;
+    padding: 18px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #3ce0b0;
+}
+
+.form-footnote {
+    font-size: 11px;
+    color: #666;
+    margin-top: 16px;
+    line-height: 1.4;
+}
